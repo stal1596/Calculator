@@ -1,3 +1,7 @@
+// Initialize variables to store the parts of the calculation
+let firstNumber = "";
+let operator = "";
+let secondNumber = "";
 // 1. Add
 function add(a, b) {
     return a + b;
