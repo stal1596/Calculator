@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Odin Calculator</title>
+    <style>
+        /* Optional basic styling just to make it presentable */
+        .calculator { width: 250px; margin: 50px auto; padding: 20px; border: 2px solid #333; border-radius: 5px; }
+        .display { width: 100%; height: 50px; font-size: 2rem; text-align: right; margin-bottom: 15px; padding: 5px; box-sizing: border-box; background: #eee; }
+        .buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+        button { padding: 15px; font-size: 1.2rem; cursor: pointer; }
+        .clear { grid-column: span 4; background-color: #ff4d4d; color: white; }
+    </style>
+</head>
+<body>
+
+<div class="calculator">
+    <!-- Display initialized with dummy placeholder text -->
+    <div id="display" class="display">0</div>
+    
+    <div class="buttons">
+        <button class="clear" onclick="clearCalculator()">Clear</button>
+
+        <button onclick="appendDigit('7')">7</button>
+        <button onclick="appendDigit('8')">8</button>
+        <button onclick="appendDigit('9')">9</button>
+        <button onclick="setOperator('/')">/</button>
+
+        <button onclick="appendDigit('4')">4</button>
+        <button onclick="appendDigit('5')">5</button>
+        <button onclick="appendDigit('6')">6</button>
+        <button onclick="setOperator('*')">*</button>
+
+        <button onclick="appendDigit('1')">1</button>
+        <button onclick="appendDigit('2')">2</button>
+        <button onclick="appendDigit('3')">3</button>
+        <button onclick="setOperator('-')">-</button>
+
+        <button onclick="appendDigit('0')">0</button>
+        <!-- Extra credit decimal point hook -->
+        <button onclick="appendDecimal()">.</button> 
+        <button onclick="calculate()">=</button>
+        <button onclick="setOperator('+')">+</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
