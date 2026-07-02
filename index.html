@@ -10,16 +10,18 @@
         .buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
         button { padding: 15px; font-size: 1.2rem; cursor: pointer; }
         .clear { grid-column: span 4; background-color: #ff4d4d; color: white; }
+        .equal { grid-column: 3/5; background-color: #4CAF50; color: white; }
     </style>
 </head>
 <body>
 
 <div class="calculator">
-    <!-- Display initialized with dummy placeholder text -->
     <div id="display" class="display">0</div>
     
     <div class="buttons">
         <button class="clear" onclick="clearCalculator()">Clear</button>
+        <!-- Added Backspace Button -->
+        <button onclick="handleBackspace()">⌫</button> 
 
         <button onclick="appendDigit('7')">7</button>
         <button onclick="appendDigit('8')">8</button>
@@ -37,12 +39,15 @@
         <button onclick="setOperator('-')">-</button>
 
         <button onclick="appendDigit('0')">0</button>
-        <!-- Extra credit decimal point hook -->
+        <!-- Decimal Button -->
         <button onclick="appendDecimal()">.</button> 
-        <button onclick="calculate()">=</button>
         <button onclick="setOperator('+')">+</button>
+        <button onclick="clearCalculator()">CE</button>
+        <button class="equal" onclick="calculate()">=</button>
     </div>
 </div>
+
+
 
 <script src="script.js"></script>
 </body>
